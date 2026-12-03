@@ -12,4 +12,4 @@
 - [Video tracking software](Video-tracking-software)
 - [Open-source software](Open-source-software)
 
-[Open Kinemat](https://kinemat.pages.dev)
+[Open Kinemat](https://kinemat.app)
